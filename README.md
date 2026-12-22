@@ -1,11 +1,12 @@
 # OpenLine CSM — Canon · Coach · Students (Receipts-Native)
 
-**What this is**
-A tiny, working “constraint surfer” with a Terrynce Curve built in.
+**A small simulator for adapting behavior within a fixed resource and safety rule set.**
+
+The Python coach proposes bounded style changes, evaluates a shadow run against the Canon, and records whether the change was adopted. It illustrates the Terrynce Curve-inspired constraints in a simulator, not a validated universal physical law or production agent control mechanism. [Inspect the coach](coach/coach.py).
 - **Canon (law)**: Budget (Ic ≤ k·AMB), Bend (κ < κc), and a small Emergence benchmark.
 - **Coach (style)**: proposes tiny, bounded nudges per lane (forgiveness, smoothing, VKD, reflex order).
 - **Students**: any agent/model (a transparent simulator here).
-- **Receipts**: every run emits a one-screen proof to GitHub Pages.
+- **Receipts**: every run emits a one-screen tuning record to GitHub Pages.
 
 **Live page (after enabling Pages → main → /docs)**
 `https://<you>.github.io/openline-csm/`
